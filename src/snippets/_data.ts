@@ -312,7 +312,7 @@ export const topicsData: TopicData[] = [
       {
         id: "conformanceGetVersion",
         title: "getVersion",
-        explanation: "Checks that the version looks like vendor-major.minor.patch and is 7 to 30 bytes.",
+        explanation: "Checks that the version looks like vendor-major.minor.patch, with optional BRC-263 capability flags after a ~, and is 7 to 30 bytes.",
         code: conformanceGetVersion
       },
       {
